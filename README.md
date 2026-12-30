@@ -2,6 +2,8 @@
 
 **A product marketing case study: giving each of Fishwife's 16 tins one clear job, so a shopper can pick one.**
 
+**[See the page](https://sadiegberg.github.io/fishwife-brand-study/)**
+
 ![The 16 tins on a shelf, sorted by job](shelf.jpg)
 
 This is an independent project, not work for Fishwife. The tins were drawn for this page and are not Fishwife's artwork.
@@ -45,4 +47,4 @@ The questions, tin characters and rules for the AI are in [`docs/quiz.js`](docs/
 
 Theme codes: V taste, R eaten with food, Q quality, T straight from the tin, H health or protein, C price, P packaging, G gift, S sourcing, N new or surprised, F not fishy. The "new or surprised" count is the least reliable.
 
-To see the page, open `docs/index.html` in a browser.
+The page is live at <https://sadiegberg.github.io/fishwife-brand-study/>.
