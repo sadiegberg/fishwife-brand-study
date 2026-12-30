@@ -29,7 +29,7 @@ The live conversation needs AI and voice services, so it runs only inside Claude
 
 [![My quiz result: The Enthusiastic Storyteller](docs/quiz-demo.jpg)](https://sadiegberg.github.io/fishwife-brand-study/#quiz)
 
-**[Watch the recording](https://sadiegberg.github.io/fishwife-brand-study/#quiz)** (5 minutes, with sound). You'll hear the interviewer; my answers are silent and appear on screen. The interviewer's voice was recorded separately and added afterward.
+**[Watch the recording](https://sadiegberg.github.io/fishwife-brand-study/#quiz)** (5 minutes, with sound). You'll hear the interviewer; my answers are silent and appear on screen.
 
 The questions, tin characters and rules for the AI are in [`docs/quiz.js`](docs/quiz.js). A quote appears in a result only if the person really said it. The characters are invented for this project, and the result is for fun, not a personality assessment. The format was inspired by Listen Labs' personality test.
 
