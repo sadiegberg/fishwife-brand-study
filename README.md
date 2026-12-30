@@ -1,4 +1,4 @@
-# Which Fishwife tin is for whom?
+# Which Fishwife Tin Is for Whom?
 
 **A product marketing case study: giving each of Fishwife's 16 tins one clear job, so a shopper can pick one.**
 
@@ -8,7 +8,7 @@
 
 This is an independent project, not work for Fishwife. The tins were drawn for this page and are not Fishwife's artwork.
 
-## The problem
+## The Problem
 
 People like Fishwife's tins, but the product pages don't help anyone choose.
 
@@ -16,14 +16,14 @@ People like Fishwife's tins, but the product pages don't help anyone choose.
 - **Beginners get stuck.** The FAQ's first pick for newcomers is sold out until early 2027. Its other single-tin pick costs $40 for three.
 - **Customers talk about eating it.** About 61% of recent reviews mention taste and 25% mention food they ate it with. About 1% mention sourcing, which almost every page explains.
 
-## What I made
+## What I Made
 
-- **A shelf** of all 16 tins sorted into seven jobs, such as "First try" and "Quick lunch". Tap a tin to see who it's for and what customers say.
+- **A shelf** of all 16 tins sorted into seven jobs, such as "First Try" and "Quick Lunch". Tap a tin to see who it's for and what customers say.
 - **One line for each job**, as a simple message guide.
 - **Two rewritten product pages**, shown next to a summary of the current ones.
 - **A voice quiz** that matches a person to a tin. An AI interviewer asks questions out loud, follows up on the answers, and explains the match using the person's own words.
 
-## The quiz
+## The Quiz
 
 The live conversation needs AI and voice services, so it runs only inside Claude. The page shows a recording of me taking it, plus an example result from a made-up person.
 
