@@ -25,7 +25,11 @@ People like Fishwife's tins, but the product pages don't help anyone choose.
 
 ## The quiz
 
-The live conversation needs AI and voice services, so it runs only inside Claude. On a normal web page, you'll see an example result from a made-up person instead.
+The live conversation needs AI and voice services, so it runs only inside Claude. The page shows a recording of me taking it, plus an example result from a made-up person.
+
+[![My quiz result: The Enthusiastic Storyteller](docs/quiz-demo.jpg)](https://sadiegberg.github.io/fishwife-brand-study/#quiz)
+
+**[Watch the recording](https://sadiegberg.github.io/fishwife-brand-study/#quiz)** (5 minutes, no sound; my answers appear on screen).
 
 The questions, tin characters and rules for the AI are in [`docs/quiz.js`](docs/quiz.js). A quote appears in a result only if the person really said it. The characters are invented for this project, and the result is for fun, not a personality assessment. The format was inspired by Listen Labs' personality test.
 
@@ -42,6 +46,7 @@ The questions, tin characters and rules for the AI are in [`docs/quiz.js`](docs/
 |---|---|
 | `docs/index.html` | The page |
 | `docs/quiz.js` | The quiz questions, tin characters and AI instructions |
+| `docs/quiz-demo.mp4` | The recording of me taking the quiz |
 | `data/tins.csv` | Price, size, review counts and stock for each tin |
 | `data/review_tags.csv` | 720 review entries (698 different reviews) with stars, month and theme codes. No names or review text |
 
